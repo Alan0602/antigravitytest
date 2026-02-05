@@ -68,7 +68,7 @@ This entire experience was built using the **Vibe Coding** workflow. Here is the
 ---
 
 <p align="start">
-  <small>Hosted Link<a href="https://antigravitytest-rosy.vercel.app/">Antigravity</a></small>
+  <small>Hosted Link<a href="https://antigravitytest-rosy.vercel.app/"> Antigravity Tester</a></small>
 </p>
 
 <p align="center">
